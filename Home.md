@@ -1,0 +1,1 @@
+A WPF based app to explore all the movies present in your disk with IMDB movie info associated with it.
